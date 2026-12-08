@@ -1,0 +1,110 @@
+import type { Messages } from "./en";
+
+export const uz: Messages = {
+  layout: {
+    defaultTitle: "T3 Code",
+    defaultDescription: "T3 Code. Kod yozuvchi agentlar uchun ochiq kodli boshqaruv paneli.",
+    socialImageAlt:
+      "T3 Code: kod yozuvchi agentlar uchun ochiq kodli boshqaruv paneli. Claude Code, Codex, OpenCode, Grok Build, Muse Code va Antigravity.",
+    homeLabel: "T3 Code bosh sahifasi",
+    docs: "Hujjatlar",
+    download: "Yuklab olish",
+    starsLabel: "GitHubʼda T3 Codeʼga yulduz bering, {stars} ta yulduz",
+    githubStars: "GitHubʼda {stars} ta yulduz",
+    language: "Til",
+    mitLicensed: "MIT litsenziyasi",
+    iosApp: "iOS ilovasi",
+    androidApp: "Android ilovasi",
+    terms: "Shartlar",
+    privacy: "Maxfiylik",
+    security: "Xavfsizlik",
+  },
+  home: {
+    title: "T3 Code | Kod yozuvchi agentlar uchun ochiq kodli boshqaruv paneli",
+    description: "T3 Code. Kod yozuvchi agentlar uchun ochiq kodli boshqaruv paneli.",
+    heroTitle: ["Kod yozuvchi agentlar", "uchun ochiq kodli", "boshqaruv paneli."],
+    heroSub:
+      "Claude Code, Codex, Antigravity, OpenCode, Grok Build va Muse Codeʼni bitta joydan boshqaring. Oʻz obunangizdan foydalaning. Butun loyihani fork qiling.",
+    downloadForMac: "macOS uchun yuklab olish",
+    downloadForWindows: "Windows uchun yuklab olish",
+    downloadForLinux: "Linux uchun yuklab olish",
+    downloadForIos: "iOS uchun yuklab olish",
+    downloadForAndroid: "Android uchun yuklab olish",
+    sourceLink: "Kodimizni oʻgʻirlang (qonuniy)",
+    alsoOnPhone: "Telefoningizda ham:",
+    screenshotAlt:
+      "T3 Code bitta thread ichida Claude, Codex, Muse va Gemini subagentlarini ishga tushirmoqda",
+    endorsementsTitle: "{users} dan ortiq dasturchi chidab kelmoqda",
+    endorsementsSub: "Baʼzilari hatto bu haqda tvit ham yozishgan.",
+    endorsementsLabel: "Dasturchilar fikrlari",
+    readPost: "{handle}ning X dagi postini oʻqish",
+    harnessTitle: "Oʻz obunangiz bilan keling",
+    harnessBody:
+      "T3 Code tokenlarni qayta sotmaydi. Claude Code, Codex, Antigravity, OpenCode, Grok Build yoki Muse Codeʼni oʻzingizdagi hisob maʼlumotlari bilan ulang. Biz ularni boshqaramiz, tarifingiz esa sizda qoladi.",
+    googleSignIn: "Google orqali kirish",
+    harnessPoints: [
+      "Kalitlar qayta sotilmaydi. Kvota cheklovlari yoʻq.",
+      "Thread oʻrtasida modelni almashtiring.",
+      "Har hafta yangi harnesslar qoʻshiladi.",
+    ],
+    gitVisualLabel:
+      "T3 Code Git ish jarayoni tasviri: diffni koʻrib chiqish, oʻzgarishlarni commit va push qilish hamda pull request ochish.",
+    prReady: "Tayyor",
+    prCommits: "3 ta commit",
+    viewDiff: "Diffni koʻrish",
+    openPullRequest: "Pull request ochish",
+    commitPush: "Commit va push",
+    gitTitle: "Commit, push va PR uchun bitta tugma.",
+    gitBody:
+      "Har bir agent threadi oʻz branchiga yozadi. Natija yaxshi boʻlsa, bitta tugma GitHubʼda sarlavhasi, tavsifi va oʻzgarishlar roʻyxati avtomatik yozilgan PR ochadi. Terminalda ovora boʻlish shart emas.",
+    gitPoints: [
+      "PR sarlavhalari va tavsiflari avtomatik yoziladi",
+      "Push qilishdan oldin diffni shu yerning oʻzida koʻrib chiqing",
+      "Draft PR, PR steklari, PRʼni tuzatish",
+      "Mavjud GitHub hisobingiz bilan ishlaydi",
+    ],
+    openTitle: "Biror narsa yoqmasa, fork qiling.",
+    openPoints: [
+      {
+        lead: "Interfeysni oʻzgartiring.",
+        rest: "Har bir ekranni oʻz didingizga moslab bezang.",
+      },
+      {
+        lead: "Agent qoʻshing.",
+        rest: "Oʻz vositalaringiz, modellaringiz va jarayonlaringizni ulang.",
+      },
+      {
+        lead: "Oʻz buildingizni chiqaring.",
+        rest: "Oʻz serveringizda ishlating yoki oʻz nomingiz bilan tarqating.",
+      },
+    ],
+    stars: "{stars} ta yulduz",
+    forkOnGithub: "GitHubʼda fork qilish",
+    browseSource: "Manba kodini koʻrish",
+    ctaTitle: "Agentlaringiz terminaldan yaxshiroq narsaga loyiq.",
+    ctaSub:
+      "T3 Code bepul, ochiq kodli va tez. Uni oʻrnating, allaqachon pul toʻlayotgan harnessingizni ulang va agentlaringiz ishga kirishsin.",
+    otherPlatforms: "Boshqa platformalar",
+  },
+  download: {
+    title: "T3 Codeʼni macOS, Windows va Linux uchun yuklab oling | T3 Code",
+    description:
+      "T3 Code rasmiy desktop ilovasini macOS, Windows yoki Linux uchun yuklab oling yoki iOS va Android ilovalarini oling. t3.codes yagona rasmiy yuklab olish sayti.",
+    breadcrumb: "Yuklab olish",
+    heading: "T3 Codeʼni yuklab olish",
+    channelLabel: "Reliz kanali",
+    stable: "Barqaror",
+    nightly: "Nightly",
+    intelNote: "Intel Macʼdami? {link}.",
+    intelLink: "x64 buildni yuklab oling",
+    armNote: "ARMdami? arm64 {deb} yoki {appimage} faylini yuklab oling.",
+    mobile: "Mobil",
+    iphoneIpad: "iPhone va iPad",
+    terminal: "Terminal",
+    tryOnce: "Yoki oʻrnatmasdan bir marta sinab koʻring:",
+    allBuilds: "Barcha buildlar {link}da",
+    releasesPage: "GitHub relizlar sahifasi",
+    builtAgo: "{age} yigʻilgan",
+    releasesFallback: "Relizlar",
+  },
+};

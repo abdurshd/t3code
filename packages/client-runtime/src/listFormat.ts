@@ -1,14 +1,20 @@
 import { mFallback, msg } from "gt-i18n";
 import type { M } from "gt-i18n";
 
-/** "A, B, and C" in `locale`. Hermes ships without Intl.ListFormat, so it joins with `resolve`. */
+const language = (tag: string) => tag.split("-")[0]!.toLowerCase();
+
+/**
+ * "A, B, and C" in `locale`. Hermes ships without Intl.ListFormat, and Chromium's ICU lacks some
+ * locales (uz) and formats them in English, so both join with `resolve` instead.
+ */
 export function formatConjunctionList(
   items: ReadonlyArray<string>,
   locale: string,
   resolve: M = mFallback,
 ): string {
   if (typeof Intl.ListFormat === "function") {
-    return new Intl.ListFormat(locale, { type: "conjunction" }).format(items);
+    const format = new Intl.ListFormat(locale, { type: "conjunction" });
+    if (language(format.resolvedOptions().locale) === language(locale)) return format.format(items);
   }
   if (items.length <= 1) return items[0] ?? "";
   if (items.length === 2) {

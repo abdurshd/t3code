@@ -1,5 +1,6 @@
 import { threadIssueKeyOf, type ScopedThreadRef, type ThreadIssueLink } from "@t3tools/contracts";
-import { useGT, useLocale, plural, part } from "gt-react";
+import { formatConjunctionList } from "@t3tools/client-runtime/list-format";
+import { useGT, useLocale, useMessages, plural, part } from "gt-react";
 import { MessageSquareIcon } from "lucide-react";
 import type { MouseEvent } from "react";
 
@@ -42,6 +43,7 @@ function LinkedIssueRow({
 }) {
   const gt = useGT();
   const locale = useLocale();
+  const messages = useMessages();
   const configs = useServerConfigs();
   const detail = useLinkedIssueDetail(threadRef.environmentId, link, mountScope);
   const trackerPresentation = issueTrackerPresentation(link.tracker);
@@ -93,8 +95,10 @@ function LinkedIssueRow({
   const [firstAssignee] = assignedActors;
   const assigneeLabel = firstAssignee
     ? gt`Assignees: ${{
-        names: new Intl.ListFormat(locale).format(
+        names: formatConjunctionList(
           assignedActors.map((assignee) => assignee.name || assignee.login),
+          locale,
+          messages,
         ),
       }}`
     : undefined;

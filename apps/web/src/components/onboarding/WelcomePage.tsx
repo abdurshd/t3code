@@ -11,6 +11,7 @@ import type {
 } from "@t3tools/contracts";
 import { vendorCliInstallCommand } from "@t3tools/shared/vendorCliInstall";
 import { scopeProjectRef, scopeThreadRef } from "@t3tools/client-runtime/environment";
+import { formatConjunctionList } from "@t3tools/client-runtime/list-format";
 import { resolveProviderInstanceDisplayName as agentName } from "@t3tools/client-runtime/state/provider-instance-display";
 import {
   isAtomCommandInterrupted,
@@ -2093,8 +2094,10 @@ function useImportSourcesLabel(environmentId: EnvironmentId) {
   );
   return {
     count: sources.length,
-    label: new Intl.ListFormat(useLocale(), { type: "conjunction" }).format(
+    label: formatConjunctionList(
       sources.map((source) => IMPORT_SOURCE_NAMES[source]),
+      useLocale(),
+      useMessages(),
     ),
   };
 }

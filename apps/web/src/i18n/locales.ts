@@ -20,6 +20,16 @@ export function resolveWebLocaleSelection(
   // Undefined formats with the host locale: "system", and English over a regional English browser.
   const keepEnglishRegion =
     language === DEFAULT_LOCALE && /^en(?:-|$)/i.test(browserLocales[0] ?? "");
-  const formattingLocale = language === catalogLocale && !keepEnglishRegion ? language : undefined;
+  const formattingLocale =
+    language === catalogLocale && !keepEnglishRegion && hasDateData(language)
+      ? language
+      : undefined;
   return { catalogLocale, formattingLocale };
+}
+
+// Chromium's ICU (Chrome, Electron) has no month names for some locales (uz) and prints "M01";
+// those format with the host locale instead.
+function hasDateData(locale: string): boolean {
+  const month = new Intl.DateTimeFormat(locale, { month: "short", timeZone: "UTC" }).format(0);
+  return !/^M\d/.test(month);
 }
